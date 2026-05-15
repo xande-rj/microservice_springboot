@@ -1,0 +1,12 @@
+# Ignora todos os .env do projeto
+*.env
+
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
